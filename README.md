@@ -1,6 +1,6 @@
 # Hi, I'm Romaine
 
-Technical Product Manager with 6 years of experience building data platform and telecommunications products at large tech companies in Japan. I focus on AI product management and on building products with AI-assisted development.
+Technical Product Manager with 6 years of experience building data platform and telecommunications products at large tech companies in Japan, including Rakuten. I focus on AI product management and on building products with AI-assisted development.
 
 ## What I'm building
 
